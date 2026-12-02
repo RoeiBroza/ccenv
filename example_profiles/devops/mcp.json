@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "jenkins": {
+      "command": "jenkins-mcp",
+      "args": ["--url", "https://jenkins.example.com"],
+      "env": { "JENKINS_TOKEN": "${JENKINS_TOKEN}" }
+    },
+    "terraform-docs": {
+      "command": "terraform-docs-mcp"
+    }
+  }
+}
